@@ -1,3 +1,4 @@
+<!DOCTYPE html><html><body style="background:#05090f;color:white;text-align:center;padding:50px;font-family:sans-serif;"><h1>Prueba de Coreano</h1><button onclick="alert('¡Sí funciona!')" style="padding:15px 30px;background:#10b981;color:#000;font-weight:bold;border:none;border-radius:10px;font-size:18px;">Tócame para probar</button></body></html>
 <!DOCTYPE html>
 <html lang="es">
 <head>
