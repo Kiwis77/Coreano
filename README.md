@@ -348,3 +348,4 @@
               <tr><td class="ko">-(으)면</td><td>Si... (condicional)</td><td><span class="ko">시간이 있으면 만나요.</span> <button class="speak-btn" onclick="speak('시간이 있으면 만나요')">🔊</button></td></tr>
               <tr><td class="ko">-(으)ㄹ 수 있다</td><td>Poder hacer algo</td><td><span class="ko">한국어를 읽을 수 있어요.</span> <button class="speak-btn" onclick="speak('한국어를 읽을 수 있어요')">🔊</button></td></tr>
               <tr><td class="ko">-(으)ㄴ/는 것 같다</td><td>Creo que / parece que</td><td><span class="ko">오늘 추운 것 같아요.</span> 
+</script></body></html>
